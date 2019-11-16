@@ -5,3 +5,15 @@
 
 ## Java Docs
 * Deque APIs https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html
+
+## Stack
+* offerFirst( )   
+* pollFirst( )
+* peekFirst( )
+
+## Queue
+* offerLast( ) 
+* pollFirst( )
+* peekFirst( )
+
+## Comparison of Methods

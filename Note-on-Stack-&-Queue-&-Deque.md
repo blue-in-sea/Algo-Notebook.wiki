@@ -17,3 +17,4 @@
 * peekFirst( )
 
 ## Comparison of Methods
+<img width="835" alt="Screen Shot 2019-11-15 at 6 30 20 PM" src="https://user-images.githubusercontent.com/44347786/68984589-855bc080-07d6-11ea-9bef-da7a0edffcd9.png">

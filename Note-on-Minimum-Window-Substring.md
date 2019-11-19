@@ -19,3 +19,12 @@
 <img width="1220" alt="c" src="https://user-images.githubusercontent.com/44347786/69121173-45f4d480-0a61-11ea-8c32-a687f92a6df8.png">
 
 ## Code
+> intialization
+<img width="957" alt="1" src="https://user-images.githubusercontent.com/44347786/69121302-9b30e600-0a61-11ea-8395-8da5b21294b2.png">
+
+> for and while conditions
+<img width="952" alt="2" src="https://user-images.githubusercontent.com/44347786/69121304-9bc97c80-0a61-11ea-98af-97c04f925e78.png">
+
+> processing return 
+<img width="958" alt="3" src="https://user-images.githubusercontent.com/44347786/69121303-9b30e600-0a61-11ea-9d37-a95206436c60.png">
+

@@ -9,11 +9,13 @@
 * 完成的字符数=B中不同的字符数当前区间包含组成B的所有字符
 
 ## Sketch
-### 思路
+>  思路
 <img width="687" alt="a" src="https://user-images.githubusercontent.com/44347786/69121166-42f9e400-0a61-11ea-9b00-500ae6b41270.png">
 
-### 证明
+> 证明
 <img width="1208" alt="b" src="https://user-images.githubusercontent.com/44347786/69121170-442b1100-0a61-11ea-9278-ca175f31f4c2.png">
 
-### 实现细节
+> 实现细节
 <img width="1220" alt="c" src="https://user-images.githubusercontent.com/44347786/69121173-45f4d480-0a61-11ea-8c32-a687f92a6df8.png">
+
+## Code

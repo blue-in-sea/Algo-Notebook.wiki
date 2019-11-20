@@ -11,6 +11,10 @@
 * 1.4.1 Kth Smallest Numbers in Unsorted Array (L461)
 * 1.4.2 Kth Smallest Number In Sorted Matrix (L401)
 * 1.4.2 Kth Smallest Sum In Two Sorted Array 
+### Other Possible Follow-ups
+* 想法一: 给两个包含正整数的数组，求两两之积的第 K 小
+* 想法二: 在BST上求从小到大第 K 个
+* 想法三: 在一个最小堆里求从小到大第 K 个
 
 ## Chapter 4
 ### Sweep Line

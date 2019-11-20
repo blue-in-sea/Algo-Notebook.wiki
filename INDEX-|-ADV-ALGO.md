@@ -20,5 +20,8 @@
 ### Sweep Line
 * 4.2.1 扫描线算法1: Number of airplanes in the sky (L391)
 * 4.2.2 扫描线算法 2 Building Outline (L131) *
-
+### (其他)扫描线类
+* Meeting Rooms II (L919, very similar to airplanes)
+* Time Intersection
+* Building Outline 算法动图模拟 [The skyline problem](https://briangordon.github.io/2014/08/the-skyline-problem.html)
 

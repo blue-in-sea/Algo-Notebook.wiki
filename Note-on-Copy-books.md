@@ -6,6 +6,9 @@
 *   - 第二个人, ...
 * 如果需要的(抄写员 > K) => [说明答案一定 > T, 反之答案一定 < T]   二分答案!!
 
+## Overall 
+<img width="933" alt="x" src="https://user-images.githubusercontent.com/44347786/69385249-56d16000-0c84-11ea-9231-e6a493cd0884.png">
+
 ## Sketch 
 > 贪心算法的思路, 无论开始怎么分, 2最后可以吐出来给抄3本书的人完成
 <img width="909" alt="2" src="https://user-images.githubusercontent.com/44347786/69382210-33a2b280-0c7c-11ea-877d-e8db50fbde50.png">

@@ -18,6 +18,21 @@
 <img width="919" alt="3" src="https://user-images.githubusercontent.com/44347786/69288651-ca5d6980-0bbf-11ea-82a4-6e8f719ea1f6.png">
 
 ### Convert to a Binary Search Problem 
+<img width="922" alt="1" src="https://user-images.githubusercontent.com/44347786/69291762-cfbfb180-0bc9-11ea-9b06-d6cad88bda11.png">
+
+> Key!!
+<img width="904" alt="3" src="https://user-images.githubusercontent.com/44347786/69291764-d1897500-0bc9-11ea-8d14-437e12635906.png">
+
+<img width="891" alt="2" src="https://user-images.githubusercontent.com/44347786/69291763-d0584800-0bc9-11ea-90a7-0f6780d15020.png">
+
+<img width="892" alt="4" src="https://user-images.githubusercontent.com/44347786/69291776-d77f5600-0bc9-11ea-9065-fe49decd791e.png">
+
+> 二分精确度
+<img width="912" alt="5" src="https://user-images.githubusercontent.com/44347786/69291778-d9491980-0bc9-11ea-8fa6-59a0d928bdb9.png">
+
+> 二分范围 (initial values for l and r)
+<img width="914" alt="6" src="https://user-images.githubusercontent.com/44347786/69291781-da7a4680-0bc9-11ea-9e6e-78ad4aee02ea.png">
+
 
 
 ## Code

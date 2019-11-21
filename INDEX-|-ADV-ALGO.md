@@ -24,4 +24,13 @@
 * Meeting Rooms II (L919, very similar to airplanes)
 * Time Intersection
 * Building Outline 算法动图模拟 [The skyline problem](https://briangordon.github.io/2014/08/the-skyline-problem.html)
+### Binary Search on Result
+> 1. 找到可行解范围
+> 2. 猜答案
+> 3. 检验条件
+> 4. 调整搜索范围
+* 4.3.1 二分法1 Find Peak element
+* 4.3.3 二分法2 Sqrt(x)
+* 4.3.5 二分法3 Copy books (L437)
+* 4.3.7 二分法5 Maximum Average Subarray II
 

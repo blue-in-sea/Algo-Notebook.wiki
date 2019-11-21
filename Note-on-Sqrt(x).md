@@ -8,5 +8,7 @@
 <img width="911" alt="b" src="https://user-images.githubusercontent.com/44347786/69374956-d81cf880-0c6c-11ea-8e33-836adadcf9c4.png">
 > 二分精确度
 <img width="907" alt="c" src="https://user-images.githubusercontent.com/44347786/69374957-d94e2580-0c6c-11ea-80d1-aa75486acc9f.png">
+> 二分最小的range, 达到以后就可以停止了
 <img width="921" alt="d" src="https://user-images.githubusercontent.com/44347786/69374992-e8cd6e80-0c6c-11ea-8533-84c0805d8f2c.png">
+> 如果让精确到小数点后 t 位数, 我的二分复杂度 * tlog2(10) = 3.32...
 <img width="917" alt="e" src="https://user-images.githubusercontent.com/44347786/69374995-e9fe9b80-0c6c-11ea-9b58-87f57e038ec6.png">

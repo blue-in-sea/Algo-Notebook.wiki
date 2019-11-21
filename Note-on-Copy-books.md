@@ -7,3 +7,12 @@
 * 如果需要的(抄写员 > K) => [说明答案一定 > T, 反之答案一定 < T]   二分答案!!
 
 ## Sketch 
+> 贪心算法的思路, 无论开始怎么分, 2最后可以吐出来给抄3本书的人完成
+<img width="909" alt="2" src="https://user-images.githubusercontent.com/44347786/69382210-33a2b280-0c7c-11ea-877d-e8db50fbde50.png">
+
+> 当时间单调递增, 需要的抄书员等于或者递减
+<img width="899" alt="3" src="https://user-images.githubusercontent.com/44347786/69382215-34d3df80-0c7c-11ea-9d63-9c56dd4ff96f.png">
+
+> 或者当时间单调递减, 需要的抄书员等于或者增加
+<img width="911" alt="4" src="https://user-images.githubusercontent.com/44347786/69382216-34d3df80-0c7c-11ea-9a90-02c2395c222e.png">
+> 找一个临界点 k 使得抄书员最少

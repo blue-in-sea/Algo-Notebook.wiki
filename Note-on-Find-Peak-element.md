@@ -2,7 +2,8 @@
 * 首先，这样的P肯定存在
 * 二分查找，对于mid位置，如果A[mid]<A[mid+1]，继续向右找；否则向左
 * (left + 1) < right + post processing 
-* or (left) <= right + res = mid on both part
+* or (left) <= right + (if ... else ... judging mid)
+
 
 ## Sketch 
 > Proof by Contradiction, why P must exist

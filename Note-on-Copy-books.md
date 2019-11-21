@@ -21,9 +21,10 @@
 <img width="911" alt="4" src="https://user-images.githubusercontent.com/44347786/69382216-34d3df80-0c7c-11ea-9a90-02c2395c222e.png">
 
 ## 算法时间复杂度
-* 确定上界和下界
+> 确定上界和下界
 <img width="897" alt="3" src="https://user-images.githubusercontent.com/44347786/69382985-08b95e00-0c7e-11ea-8f8f-0f938619c745.png">
-* 确定判定所需要的时间
+
+> 确定判定所需要的时间
 <img width="900" alt="5" src="https://user-images.githubusercontent.com/44347786/69382957-ee7f8000-0c7d-11ea-8a8d-504716e2b1a1.png">
 
 ## 贪心算法的思路和大致证明

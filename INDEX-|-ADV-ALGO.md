@@ -33,5 +33,6 @@
 * 4.3.3 二分法2 Sqrt(x)
 > 原问题求 max or min 转化成判定问题 yes or no 对于当前区间
 * 4.3.5 二分法3 Copy books (L437)
+* 4.3.6 二分法4 Find the Duplicate Number (L633)
 * 4.3.7 二分法5 Maximum Average Subarray II
 

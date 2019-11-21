@@ -14,5 +14,6 @@
 <img width="899" alt="3" src="https://user-images.githubusercontent.com/44347786/69382215-34d3df80-0c7c-11ea-9d63-9c56dd4ff96f.png">
 
 > 或者当时间单调递减, 需要的抄书员等于或者增加
+> * 找一个临界点 k 使得抄书员最少
 <img width="911" alt="4" src="https://user-images.githubusercontent.com/44347786/69382216-34d3df80-0c7c-11ea-9a90-02c2395c222e.png">
-> 找一个临界点 k 使得抄书员最少
+

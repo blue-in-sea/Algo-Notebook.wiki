@@ -31,6 +31,7 @@
 > 4. 调整搜索范围
 * 4.3.1 二分法1 Find Peak element (L75)
 * 4.3.3 二分法2 Sqrt(x)
+> 原问题求 max or min 转化成判定问题 yes or no 对于当前区间
 * 4.3.5 二分法3 Copy books (L437)
 * 4.3.7 二分法5 Maximum Average Subarray II
 

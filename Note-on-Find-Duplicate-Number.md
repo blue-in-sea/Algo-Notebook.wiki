@@ -12,6 +12,9 @@
 * 而对于所有T<S, <=T的个数小于等于T
 * 二分法, O(nlog2n)
 
+## Key
+* Duplicate 的位置决定了位移从哪儿开始出现
+
 ## Sketch 
 > Duplicate 本身和右边的情况
 <img width="848" alt="1" src="https://user-images.githubusercontent.com/44347786/69385708-d6abfa00-0c85-11ea-9ddb-ade0f94bf2ae.png">

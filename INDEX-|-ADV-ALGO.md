@@ -2,7 +2,7 @@
 ### 两个指针-前向型指针 - Two Pointer Problem
 * 1.2.2 同向双指针1: Minimum size subarray sum (L460)
 * 1.2.3 同向双指针2: Longest Substring Without Repeating (L384)
-* 1.2.4 同向双指针3: Minimun Window Substring (L32)
+* 1.2.4 同向双指针3: Minimum Window Substring (L32)
 ### (其他)快慢指针类
 * Remove Nth Node From End of List (fast指针领先slow指针n位)
 * Find the Middle of Linked List (fast指针走两步，slow指针走一步)
@@ -29,7 +29,7 @@
 > 2. 猜答案
 > 3. 检验条件
 > 4. 调整搜索范围
-* 4.3.1 二分法1 Find Peak element
+* 4.3.1 二分法1 Find Peak element (L75)
 * 4.3.3 二分法2 Sqrt(x)
 * 4.3.5 二分法3 Copy books (L437)
 * 4.3.7 二分法5 Maximum Average Subarray II

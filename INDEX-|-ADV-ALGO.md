@@ -30,6 +30,11 @@
 > 4. Maximum Rectangle 
 > 5. Max Tree
 
+### Heap 
+* 3.2.2 堆的高级应用例题1 From Medium from Data Stream
+
+
+
 ## Chapter 4
 ### Sweep Line
 * 4.2.1 扫描线算法1: Number of airplanes in the sky (L391) ✰

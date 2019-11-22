@@ -17,6 +17,19 @@
 * 想法三: 在一个最小堆里求从小到大第 K 个
 
 ## Chapter 4
+### Heap and Stack 
+> 堆 Heap 
+> 1. Data Stream Median 
+> 2. Sliding Window Median 
+> 3. Trapping Rain Water II 
+> 栈 Stack 
+> 1. Min Stack 
+> 2. Decode Strings 
+> 3. Largest Rectangle in Histogram 
+> 4. Maximum Rectangle 
+> 5. Max Tree
+
+## Chapter 4
 ### Sweep Line
 * 4.2.1 扫描线算法1: Number of airplanes in the sky (L391) ✰
 * 4.2.2 扫描线算法 2 Building Outline (L131) 

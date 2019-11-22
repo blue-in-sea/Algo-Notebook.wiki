@@ -14,6 +14,3 @@
 ## Sketch 
 <img width="914" alt="cc" src="https://user-images.githubusercontent.com/44347786/69408577-e26edf00-0ccc-11ea-83d0-d17ace57b97f.png">
 <img width="893" alt="dd" src="https://user-images.githubusercontent.com/44347786/69408576-e26edf00-0ccc-11ea-94ca-b5f443a4c224.png">
-
-## Code
-<img width="1280" alt="e" src="https://user-images.githubusercontent.com/44347786/69409340-52319980-0cce-11ea-807f-fd29dcf46934.png">

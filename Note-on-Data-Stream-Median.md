@@ -18,7 +18,7 @@
 <img width="956" alt="b" src="https://user-images.githubusercontent.com/44347786/69399931-95cbd980-0cb5-11ea-86f0-2f811e8682b2.png">
 
 ## Sketch
-> Quick Select
+> Naive Sorting + Quick Select
 <img width="883" alt="2" src="https://user-images.githubusercontent.com/44347786/69401819-aed78900-0cbb-11ea-81ee-0f5a6e23950e.png"> 
 
 > Insertion Sort

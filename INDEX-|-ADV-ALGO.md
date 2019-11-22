@@ -33,6 +33,9 @@
 ### Heap 
 * 3.2.2 堆的应用1 From Medium from Data Stream
 * 3.2.3 堆的应用2 Sliding window medium
+* 3.2.4 堆的应用3 Trapping Rain Water II ✰ ▻
+### Stack 
+* 3.3.1 栈的应用1: Minstack
 
 ## Chapter 4
 ### Sweep Line

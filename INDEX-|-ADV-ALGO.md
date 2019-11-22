@@ -32,8 +32,7 @@
 
 ### Heap 
 * 3.2.2 堆的应用1 From Medium from Data Stream
-
-
+* 3.2.3 堆的应用2 Sliding window medium
 
 ## Chapter 4
 ### Sweep Line

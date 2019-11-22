@@ -38,7 +38,7 @@
 ## Chapter 4
 ### Sweep Line
 * 4.2.1 扫描线算法1: Number of airplanes in the sky (L391) ✰
-* 4.2.2 扫描线算法 2 Building Outline (L131) 
+* 4.2.2 扫描线算法 2 Building Outline (L131) ▻
 ### (其他)扫描线类
 * Meeting Rooms II (L919, very similar to airplanes)
 * Time Intersection
@@ -53,9 +53,9 @@
 > 原问题求 max or min 转化成判定问题 yes or no 对于当前区间
 * 4.3.5 二分法3 Copy books (L437)
 * 4.3.6 二分法4 Find the Duplicate Number (L633)
-* 4.3.7 二分法5 Maximum Average Subarray II (L617) ✰
+* 4.3.7 二分法5 Maximum Average Subarray II (L617) ✰ ▻
 ### Deque
-* 4.4.0 双端队列例题 Sliding Window Maximum (L362) ✰
+* 4.4.0 双端队列例题 Sliding Window Maximum (L362) ✰ ▻
 ### 思路总结
 > 1. 扫描线: 见到区间需要排序就可以考虑扫描线
 > 2. 二分法: 按值二分，找到单调的 (排序性)

@@ -8,8 +8,8 @@
 * Find the Middle of Linked List (fast指针走两步，slow指针走一步)
 
 ### 第K大问题 - Kth Largest Problem
-* 1.4.1 Kth Smallest Numbers in Unsorted Array (L461)
-* 1.4.2 Kth Smallest Number In Sorted Matrix (L401)
+* 1.4.1 Kth Smallest Numbers in Unsorted Array (L461) ✰
+* 1.4.2 Kth Smallest Number In Sorted Matrix (L401) ✰
 * 1.4.2 Kth Smallest Sum In Two Sorted Array 
 ### Other Possible Follow-ups
 * 想法一: 给两个包含正整数的数组，求两两之积的第 K 小
@@ -19,7 +19,7 @@
 ## Chapter 4
 ### Sweep Line
 * 4.2.1 扫描线算法1: Number of airplanes in the sky (L391) ✰
-* 4.2.2 扫描线算法 2 Building Outline (L131) *
+* 4.2.2 扫描线算法 2 Building Outline (L131) 
 ### (其他)扫描线类
 * Meeting Rooms II (L919, very similar to airplanes)
 * Time Intersection

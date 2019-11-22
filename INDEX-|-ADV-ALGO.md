@@ -31,7 +31,7 @@
 > 5. Max Tree
 
 ### Heap 
-* 3.2.2 堆的高级应用例题1 From Medium from Data Stream
+* 3.2.2 堆的应用1 From Medium from Data Stream
 
 
 

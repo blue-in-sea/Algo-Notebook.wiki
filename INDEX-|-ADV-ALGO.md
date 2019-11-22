@@ -37,7 +37,7 @@
 ### Stack 
 * 3.3.1 栈的应用1: Minstack
 
-## Chapter 4
+## Chapter 3
 ### Sweep Line
 * 4.2.1 扫描线算法1: Number of airplanes in the sky (L391) ✰
 * 4.2.2 扫描线算法 2 Building Outline (L131) ▻

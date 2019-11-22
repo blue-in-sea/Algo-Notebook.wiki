@@ -35,4 +35,12 @@
 * 4.3.5 二分法3 Copy books (L437)
 * 4.3.6 二分法4 Find the Duplicate Number (L633)
 * 4.3.7 二分法5 Maximum Average Subarray II
+### Deque
+* 4.4.0 双端队列例题Sliding Window Maximum
+### 思路总结
+> 1. 扫描线: 见到区间需要排序就可以考虑扫描线
+> 2. 二分法: 按值二分，找到单调的 (排序性)
+> 3. 双端队列: 维护一个候选可能的最大值集合
+
+
 

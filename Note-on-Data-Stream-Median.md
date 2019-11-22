@@ -17,8 +17,14 @@
 <img width="958" alt="a" src="https://user-images.githubusercontent.com/44347786/69399930-95cbd980-0cb5-11ea-975c-8f2f31a4c8d1.png">
 <img width="956" alt="b" src="https://user-images.githubusercontent.com/44347786/69399931-95cbd980-0cb5-11ea-86f0-2f811e8682b2.png">
 
-## Sketch 
+## Sketch
+> Quick Select
+<img width="883" alt="2" src="https://user-images.githubusercontent.com/44347786/69401819-aed78900-0cbb-11ea-81ee-0f5a6e23950e.png"> 
+
+> Insertion Sort
 <img width="898" alt="1" src="https://user-images.githubusercontent.com/44347786/69399924-93697f80-0cb5-11ea-8a6b-883032c5f5a6.png">
+
+> Two Heaps
 <img width="909" alt="2" src="https://user-images.githubusercontent.com/44347786/69399925-93697f80-0cb5-11ea-8ef5-33a7f9bc3668.png">
 <img width="892" alt="3" src="https://user-images.githubusercontent.com/44347786/69399927-95334300-0cb5-11ea-92d4-cf2c106e0cf3.png">
 <img width="903" alt="4" src="https://user-images.githubusercontent.com/44347786/69399928-95334300-0cb5-11ea-93e4-dcd87897a07c.png">

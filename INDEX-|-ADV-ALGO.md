@@ -51,7 +51,7 @@
 > * 实现非递归
 > * 单调栈解决找一个值左/右第一个比它大/小的值
 
-## Chapter 3
+## Chapter 4
 ### Sweep Line
 * 4.2.1 扫描线算法1: Number of airplanes in the sky (L391) ✰
 * 4.2.2 扫描线算法 2 Building Outline (L131) ▻

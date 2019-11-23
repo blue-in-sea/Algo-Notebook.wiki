@@ -16,7 +16,7 @@
 * 想法二: 在BST上求从小到大第 K 个
 * 想法三: 在一个最小堆里求从小到大第 K 个
 
-## Chapter 4
+## Chapter 3
 ### Heap and Stack 
 > 堆 Heap 
 > 1. Data Stream Median 

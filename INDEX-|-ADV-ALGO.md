@@ -38,8 +38,8 @@
 * 3.3.1 栈的应用1: Minstack (L12) ✰
 * 3.3.1 栈的应用2: Decode String (L575)
 * 3.3.3 栈的应用3: Largest Rectangle in Histogram (L122) ✰
-* 3.3.4 栈的应用4: Maximum Rectangle (L510)
-* 3.3.5 栈的应用5: Max Tree (L1106)
+* 3.3.4 栈的应用4: Maximum Rectangle (L510) 
+* 3.3.5 栈的应用5: Max Tree (L1106) ▻
 
 ### Summary 
 > 堆 Heap 

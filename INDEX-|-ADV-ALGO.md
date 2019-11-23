@@ -49,7 +49,7 @@
 
 > 栈 Stack 
 > * 实现非递归
-> * 单调栈解决找一个值左/右第一个比它大/小的值
+> * 单调栈解(Monotonous Stack)决找一个值左/右第一个比它大/小的值
 
 ## Chapter 4
 ### Sweep Line

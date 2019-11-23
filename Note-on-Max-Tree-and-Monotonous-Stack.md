@@ -1,4 +1,4 @@
-## Monolithic Stack
+## Monotonous Stack 
 * 单调栈专门解决找一个值左/右第一个比它大/小的值
 * linear time complexity O(n)
 

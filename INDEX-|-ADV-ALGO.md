@@ -35,7 +35,21 @@
 * 3.2.3 堆的应用2 Sliding window medium
 * 3.2.4 堆的应用3 Trapping Rain Water II ✰ ▻
 ### Stack 
-* 3.3.1 栈的应用1: Minstack
+* 3.3.1 栈的应用1: Minstack (L12) ✰
+* 3.3.1 栈的应用2: Decode String (L575)
+* 3.3.3 栈的应用3: Largest Rectangle in Histogram (L122) ✰
+* 3.3.4 栈的应用4: Maximum Rectangle (L510)
+* 3.3.5 栈的应用5: Max Tree (L1106)
+
+### Summary 
+> 堆 Heap 
+> * 解决动态求最大/小值
+> * 可以解决动态第K大/小问题
+> * 双堆可以解决动态中位数
+
+> 栈 Stack 
+> * 实现非递归
+> * 单调栈解决找一个值左/右第一个比它大/小的值
 
 ## Chapter 3
 ### Sweep Line

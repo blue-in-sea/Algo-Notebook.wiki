@@ -8,9 +8,8 @@ According to the definition of Tree on [Wikipedia](https://en.wikipedia.org/wiki
 > “a tree is an undirected graph in which any two vertices are connected by exactly one path. In other words, any connected graph without simple cycles is a tree.”
 
 ### BFS
-在于每次遍历邻接表时，对于node的neighbor，放入BFS的queue中之后，就把node本身从neighbor的邻接表中移除。
+<img width="819" alt="1" src="https://user-images.githubusercontent.com/44347786/69681043-6b419e00-1072-11ea-90b1-0692592f8d8c.png">
+<img width="813" alt="2" src="https://user-images.githubusercontent.com/44347786/69681074-82808b80-1072-11ea-8467-92c0c695e776.png">
 
-
-或者，只在neighbor没有被遍历过时才放入queue中：
 
 

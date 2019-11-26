@@ -1,4 +1,5 @@
 > Prefer the one with least access times to the map
+
 `map.put(cur, map.getOrDefault(cur, 0) + 1);`
 <img width="588" alt="1" src="https://user-images.githubusercontent.com/44347786/69596500-658f7e00-0fc8-11ea-8903-c2428c556801.png">
 <img width="754" alt="2" src="https://user-images.githubusercontent.com/44347786/69596505-69bb9b80-0fc8-11ea-97b6-759f5daff8e1.png">

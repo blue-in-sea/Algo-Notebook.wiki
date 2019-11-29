@@ -3,7 +3,7 @@
 * 尽可能的不用全局变量会让 program 少出 bug (全局变量仅限于常量传递)
 * Traversal 的方式修改了程序内部 lastNode 的值
 * 反观 Divide and Conquer 是利用了 return value 的部分, 拿到左右分别 lastNode 的值, 
-没有修改的 program 的内部
+* 并没有修改 or access program 的内部
 
 ## Algo
 ### Method 1: Traversal 

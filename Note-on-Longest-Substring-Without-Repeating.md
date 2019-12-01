@@ -11,6 +11,10 @@
 
 > and golba_max when r++, update `global_max = Math.max(global_max, r - l + 1)`
 
+***
+
+<img width="723" alt="Screen Shot 2019-12-01 at 2 37 16 AM" src="https://user-images.githubusercontent.com/44347786/69911819-afbc9900-13e6-11ea-94e9-e1ee947491bb.png">
+
 ## Sketch
 <img width="758" alt="Screen Shot 2019-11-18 at 10 33 36 PM" src="https://user-images.githubusercontent.com/44347786/69117625-ea711980-0a55-11ea-84df-5d26bfca98b6.png">
 

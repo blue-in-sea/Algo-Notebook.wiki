@@ -19,4 +19,13 @@ If you want to initialize an array, try using [Array Initializer](https://docs.o
 // or
 
 `int[] data;`
+
 `data = new int[] {10,20,30,40,50,60,71,80,90,91};`
+
+## Common APIs
+[Initializing Arrays in Java](https://www.baeldung.com/java-initialize-array)
+* Arrays.fill()
+* Arrays.copyOf()
+* Arrays.setAll()
+* ArrayUtils.clone()
+

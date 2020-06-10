@@ -33,4 +33,7 @@ The key new library abstraction introduced in Java SE 8 is a `stream`, defined i
 
 Stream operations are chained together into pipelines. For example, if we wanted to color only the blue shapes red, we could say:
 
+`shapes.stream()
+.filter(s -> s.getColor() == BLUE) .forEach(s -> s.setColor(RED));`
+
 

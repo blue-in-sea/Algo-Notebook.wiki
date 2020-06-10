@@ -8,7 +8,7 @@ Instead, we pursue an evolutionary strategy of adding extension methods to exist
 A key driver for this work is making parallelism more accessible to developers. While the Java platform provides strong support for concurrency and parallelism already, developers face unnecessary impediments in migrating their code from sequential to parallel as needed. Therefore, it is important to encourage idioms that are both sequential- and parallel-friendly. This is facilitated by shifting the focus towards describing what computation should be performed, rather than how it should be performed. It is also important to strike the balance between making parallelism easier but not going so far as to make it invisible; our goal is explicit but unobtrusive parallelism. (Making parallelism transparent would introduce nondeterminism and the possibility of data races where users might not expect it.)
 
 ## Internal vs external iteration
-The Collections framework relies on the concept of external iteration, where a Collection provides, by implementing `Iterable`, a means to enumerate its elements, and clients use this to step sequentially through the elements of a collection. For example, if we wanted to set the color of every shape in a collection of shapes to red, we would write:
+The Collections framework relies on the concept of `external iteration`, where a Collection provides, by implementing `Iterable`, a means to enumerate its elements, and clients use this to step sequentially through the elements of a collection. For example, if we wanted to set the color of every shape in a collection of shapes to red, we would write:
 
 `for (Shape s : shapes) {
     s.setColor(RED);
@@ -18,7 +18,7 @@ This example illustrates external iteration; the for-each loop calls the `iterat
 * Java's for-loop is inherently sequential and must process the elements in the order specified by the collection.
 * It deprives the library method of the opportunity to manage the control flow, which might be able to provide better performance by exploiting reordering of the data, parallelism, short-circuiting, or laziness.
 
-The alternative to external iteration is internal iteration, where instead of controlling the iteration, the client delegates that to the library and passes in snippets of code to execute at various points in the computation.
+The alternative to external iteration is `internal iteration`, where instead of controlling the iteration, the client delegates that to the library and passes in snippets of code to execute at various points in the computation.
 
 The internal-iteration equivalent of the previous example is: 
 

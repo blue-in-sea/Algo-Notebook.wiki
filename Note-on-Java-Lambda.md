@@ -15,3 +15,17 @@ The Collections framework relies on the concept of external iteration, where a C
 }`
 
 This example illustrates external iteration; the for-each loop calls the `iterator()` method of `shapes`, and steps through the collection one by one. External iteration is straightforward enough, but it has several problems:
+* Java's for-loop is inherently sequential and must process the elements in the order specified by the collection.
+* It deprives the library method of the opportunity to manage the control flow, which might be able to provide better performance by exploiting reordering of the data, parallelism, short-circuiting, or laziness.
+
+The alternative to external iteration is internal iteration, where instead of controlling the iteration, the client delegates that to the library and passes in snippets of code to execute at various points in the computation.
+
+The internal-iteration equivalent of the previous example is: 
+
+`shapes.forEach(s -> s.setColor(RED));`
+
+This may appear to be a small syntactic change, but the difference is significant. The control of the operation has been handed off from the client code to the library code, allowing the libraries not only to abstract over common control flow operations, but also enabling them to potentially use laziness, parallelism, and out-of-order execution to improve performance. (Whether an implementation of `forEach` actually does any of these things is for the implementation to determine, but with internal iteration they are at least possible, whereas with external iteration, they are not.)
+
+Whereas external iteration mixes the what (color the shapes red) and the how (get an Iterator and iterate it sequentially), internal iteration lets the client dictate the what but lets the library control the how. This offers several potential benefits: client code can be clearer, since it need only focus on stating the problem, not the details of how to go about solving it, and we can move complex optimization code into libraries where it can benefit all users.
+
+

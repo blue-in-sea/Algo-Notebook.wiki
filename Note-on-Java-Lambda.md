@@ -28,4 +28,9 @@ This may appear to be a small syntactic change, but the difference is significan
 
 Whereas external iteration mixes the what (color the shapes red) and the how (get an Iterator and iterate it sequentially), internal iteration lets the client dictate the what but lets the library control the how. This offers several potential benefits: client code can be clearer, since it need only focus on stating the problem, not the details of how to go about solving it, and we can move complex optimization code into libraries where it can benefit all users.
 
+### streams
+The key new library abstraction introduced in Java SE 8 is a `stream`, defined in package `java.util.stream`. (There are several stream types; `Stream<T>` represents a stream of object references, and there are specializations such as `IntStream` to describe streams of primitives.) A stream represents a sequence of values, and exposes a set of aggregate operations that allow us to express common manipulations on those values easily and clearly. The libraries provide convenient ways to obtain stream views of collections, arrays, and other data sources.
+
+Stream operations are chained together into pipelines. For example, if we wanted to color only the blue shapes red, we could say:
+
 
